@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-16T17:30:56.994399+00:00",
-  "commit_sha": "b433966b530b20f65755723867565a2d61b2bcac",
-  "workflow_run_url": "https://github.com/jstiltner/collaborative-nested-learning/actions/runs/43918156472",
+  "generated_at": "2026-11-23T19:35:11.501480+00:00",
+  "commit_sha": "e5417f57d67d1e670c9b376090a9ff30b7cb96fc",
+  "workflow_run_url": "https://github.com/jstiltner/collaborative-nested-learning/actions/runs/45249243573",
   "scale": "full",
   "source": "benchmarks/run_bridge_ablation.py",
   "reg_strengths": [
@@ -12,9 +12,9 @@
     20.0
   ],
   "headline_strength": 5.0,
-  "headline_improvement_pct": 88.50102669404517,
+  "headline_improvement_pct": 88.8090349075975,
   "headline_cms_only_accuracy": 0.09823499747856783,
-  "headline_cms_bridges_accuracy": 0.18517397881996975,
+  "headline_cms_bridges_accuracy": 0.18547655068078667,
   "bridge_helps_accuracy": 5,
   "bridge_helps_forgetting": 1,
   "total_settings": 5
