@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-07T21:06:28.327523+00:00",
-  "commit_sha": "3aa89fcc9fb4083bfbde56ba9569ea32dfee3148",
-  "workflow_run_url": "https://github.com/jstiltner/collaborative-nested-learning/actions/runs/47917680293",
+  "generated_at": "2026-12-15T04:09:15.335806+00:00",
+  "commit_sha": "4af37197c9d7384716575831eacc252b399dccf9",
+  "workflow_run_url": "https://github.com/jstiltner/collaborative-nested-learning/actions/runs/49459667164",
   "scale": "full",
   "source": "benchmarks/run_bridge_ablation.py",
   "reg_strengths": [
